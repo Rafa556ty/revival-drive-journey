@@ -1,0 +1,37 @@
+[
+  {
+    "capability": "code",
+    "source": "github",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify original game"
+  },
+  {
+    "capability": "assets",
+    "source": "github",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify original game"
+  },
+  {
+    "capability": "game modes",
+    "source": "github",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify original game"
+  },
+  {
+    "capability": "door geometry",
+    "source": "github",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify original game"
+  },
+  {
+    "capability": "verification",
+    "source": "github",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify original game"
+  }
+]
